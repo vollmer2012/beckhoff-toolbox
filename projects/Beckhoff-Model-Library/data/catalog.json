@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-11-23",
+  "updated_on": "2026-11-30",
   "title": "倍福型号资料库",
-  "scope": "官网控制器及 EL1xxx–EL3xxx 专题整理 · 含在售及服务阶段型号 · 非完整产品目录",
+  "scope": "官网控制器及 EL1xxx–EL4xxx 专题整理 · 含在售及服务阶段型号 · 非完整产品目录",
   "sources": [
     {
       "id": "micro",
@@ -266,12 +266,12 @@
     },
     {
       "id": "el4002",
-      "title": "EL4002 模拟量输出",
+      "title": "EL4002 官方产品页",
       "url": "https://www.beckhoff.com/en-en/products/i-o/ethercat-terminals/el-ed4xxx-analog-output/el4002.html",
-      "section": "Technical data；Housing data",
+      "section": "简介 / Product status / Technical data",
       "locale": "en-en",
       "kind": "产品选型页",
-      "checked_on": "2026-11-19",
+      "checked_on": "2026-11-30",
       "revision": null,
       "published_on": null,
       "archived_file": null,
@@ -7725,6 +7725,149 @@
       "published_on": null,
       "archived_file": null,
       "sha256": null
+    },
+    {
+      "id": "el4001",
+      "title": "EL4001 官方产品页",
+      "url": "https://www.beckhoff.com/en-en/products/i-o/ethercat-terminals/el-ed4xxx-analog-output/el4001.html",
+      "section": "简介 / Product status / Technical data",
+      "locale": "en-en",
+      "kind": "产品选型页",
+      "checked_on": "2026-11-30",
+      "revision": null,
+      "published_on": null,
+      "archived_file": null,
+      "sha256": null
+    },
+    {
+      "id": "el4102",
+      "title": "EL4102 官方产品页",
+      "url": "https://www.beckhoff.com/en-en/products/i-o/ethercat-terminals/el-ed4xxx-analog-output/el4102.html",
+      "section": "简介 / Product status / Technical data",
+      "locale": "en-en",
+      "kind": "产品选型页",
+      "checked_on": "2026-11-30",
+      "revision": null,
+      "published_on": null,
+      "archived_file": null,
+      "sha256": null
+    },
+    {
+      "id": "el4021",
+      "title": "EL4021 官方产品页",
+      "url": "https://www.beckhoff.com/en-en/products/i-o/ethercat-terminals/el-ed4xxx-analog-output/el4021.html",
+      "section": "简介 / Product status / Technical data",
+      "locale": "en-en",
+      "kind": "产品选型页",
+      "checked_on": "2026-11-30",
+      "revision": null,
+      "published_on": null,
+      "archived_file": null,
+      "sha256": null
+    },
+    {
+      "id": "el4122",
+      "title": "EL4122 官方产品页",
+      "url": "https://www.beckhoff.com/en-en/products/i-o/ethercat-terminals/el-ed4xxx-analog-output/el4122.html",
+      "section": "简介 / Product status / Technical data",
+      "locale": "en-en",
+      "kind": "产品选型页",
+      "checked_on": "2026-11-30",
+      "revision": null,
+      "published_on": null,
+      "archived_file": null,
+      "sha256": null
+    },
+    {
+      "id": "el4112-0010",
+      "title": "EL4112-0010 官方产品页",
+      "url": "https://www.beckhoff.com/en-en/products/i-o/ethercat-terminals/el-ed4xxx-analog-output/el4112-0010.html",
+      "section": "简介 / Product status / Technical data",
+      "locale": "en-en",
+      "kind": "产品选型页",
+      "checked_on": "2026-11-30",
+      "revision": null,
+      "published_on": null,
+      "archived_file": null,
+      "sha256": null
+    },
+    {
+      "id": "el4712",
+      "title": "EL4712 官方产品页",
+      "url": "https://www.beckhoff.com/en-en/products/i-o/ethercat-terminals/el-ed4xxx-analog-output/el4712.html",
+      "section": "简介 / Product status / Technical data",
+      "locale": "en-en",
+      "kind": "产品选型页",
+      "checked_on": "2026-11-30",
+      "revision": null,
+      "published_on": null,
+      "archived_file": null,
+      "sha256": null
+    },
+    {
+      "id": "el4732",
+      "title": "EL4732 官方产品页",
+      "url": "https://www.beckhoff.com/en-en/products/i-o/ethercat-terminals/el-ed4xxx-analog-output/el4732.html",
+      "section": "简介 / Product status / Technical data",
+      "locale": "en-en",
+      "kind": "产品选型页",
+      "checked_on": "2026-11-30",
+      "revision": null,
+      "published_on": null,
+      "archived_file": null,
+      "sha256": null
+    },
+    {
+      "id": "el4374",
+      "title": "EL4374 官方产品页",
+      "url": "https://www.beckhoff.com/en-en/products/i-o/ethercat-terminals/el-ed4xxx-analog-output/el4374.html",
+      "section": "简介 / Product status / Technical data",
+      "locale": "en-en",
+      "kind": "产品选型页",
+      "checked_on": "2026-11-30",
+      "revision": null,
+      "published_on": null,
+      "archived_file": null,
+      "sha256": null
+    },
+    {
+      "id": "el4-overview",
+      "title": "EL/ED4xxx 官网选型总览",
+      "url": "https://www.beckhoff.com/en-en/products/i-o/ethercat-terminals/el-ed4xxx-analog-output/tabular-product-overview/",
+      "section": "EL4xxx | Analog output",
+      "locale": "en-en",
+      "kind": "产品选型页",
+      "checked_on": "2026-11-30",
+      "revision": null,
+      "published_on": null,
+      "archived_file": null,
+      "sha256": null
+    },
+    {
+      "id": "el4374-infosys",
+      "title": "EL4374 InfoSys 技术规格",
+      "url": "https://infosys.beckhoff.com/content/1033/el4374/15331929867.html",
+      "section": "Analog input / Analog output",
+      "locale": "en",
+      "kind": "官方在线文档",
+      "checked_on": "2026-11-30",
+      "revision": null,
+      "published_on": null,
+      "archived_file": null,
+      "sha256": null
+    },
+    {
+      "id": "el4122-infosys",
+      "title": "EL4122 InfoSys 技术规格",
+      "url": "https://infosys.beckhoff.com/content/1031/el41xx/13205845771.html",
+      "section": "Technische Daten",
+      "locale": "de",
+      "kind": "官方在线文档",
+      "checked_on": "2026-11-30",
+      "revision": null,
+      "published_on": null,
+      "archived_file": null,
+      "sha256": null
     }
   ],
   "products": [
@@ -12105,44 +12248,52 @@
       "id": "EL4002",
       "name": "2 通道模拟量电压输出",
       "category": "I/O 硬件",
-      "subcategory": "",
-      "family": "EtherCAT",
+      "subcategory": "EL4xxx · 模拟量输出",
+      "family": "EL4xxx",
       "kind": "完整订货号",
-      "summary": "两通道共地输出 0…10 V。",
+      "summary": "2 通道模拟量电压输出，0…10 V。",
       "specs": {
-        "通道": "2 AO",
-        "信号": "0…10 V",
+        "输出通道数": "2",
+        "输出范围": "0…10 V",
         "分辨率": "12 bit",
-        "转换时间": "约 150 µs",
-        "分布时钟": "支持",
-        "E-bus 电流": "典型 140 mA"
+        "供电": "24 V DC，经电源触点",
+        "负载": "> 5 kΩ",
+        "分布式时钟 DC": "支持",
+        "E-bus 电流": "典型 140 mA",
+        "转换时间": "约 150 µs"
       },
       "lifecycle": "正常供货（页面查阅时）",
       "review_state": "已核对官网",
       "notes": [],
       "aliases": [
+        "EL4xxx",
+        "EtherCAT",
         "IO",
-        "端子",
         "模块",
-        "AO"
+        "端子",
+        "AO",
+        "模拟量输出",
+        "电压输出"
       ],
       "source_ids": [
         "el4002"
       ],
-      "checked_on": "2026-11-19",
+      "checked_on": "2026-11-30",
       "evidence": [
         {
           "source_id": "el4002",
-          "section": "简介 / Technical data / Housing data / EL4002",
-          "observation": "两通道共地输出 0…10 V。",
+          "section": "简介 / Product status / Technical data",
+          "observation": "按具体型号页面核对信号、规格和供货状态。",
           "claims": {
-            "通道": "2 AO",
-            "信号": "0…10 V",
+            "输出通道数": "2",
+            "输出范围": "0…10 V",
             "分辨率": "12 bit",
-            "转换时间": "约 150 µs",
-            "分布时钟": "支持",
+            "供电": "24 V DC，经电源触点",
+            "负载": "> 5 kΩ",
+            "分布式时钟 DC": "支持",
             "E-bus 电流": "典型 140 mA",
-            "页面状态": "正常供货（页面查阅时）"
+            "转换时间": "约 150 µs",
+            "页面状态": "regular delivery"
           }
         }
       ]
@@ -45823,6 +45974,493 @@
           }
         }
       ]
+    },
+    {
+      "id": "EL4001",
+      "name": "1 通道模拟量电压输出",
+      "category": "I/O 硬件",
+      "subcategory": "EL4xxx · 模拟量输出",
+      "family": "EL4xxx",
+      "kind": "完整订货号",
+      "summary": "1 通道模拟量电压输出，0…10 V。",
+      "specs": {
+        "输出通道数": "1",
+        "输出范围": "0…10 V",
+        "分辨率": "12 bit",
+        "供电": "24 V DC，经电源触点",
+        "负载": "> 5 kΩ",
+        "分布式时钟 DC": "支持",
+        "E-bus 电流": "典型 140 mA",
+        "转换时间": "约 100 µs"
+      },
+      "lifecycle": "正常供货（页面查阅时）",
+      "review_state": "已核对官网",
+      "notes": [],
+      "aliases": [
+        "EL4xxx",
+        "EtherCAT",
+        "IO",
+        "模块",
+        "端子",
+        "AO",
+        "模拟量输出",
+        "电压输出"
+      ],
+      "source_ids": [
+        "el4001"
+      ],
+      "checked_on": "2026-11-30",
+      "evidence": [
+        {
+          "source_id": "el4001",
+          "section": "简介 / Product status / Technical data",
+          "observation": "按具体型号页面核对信号、规格和供货状态。",
+          "claims": {
+            "输出通道数": "1",
+            "输出范围": "0…10 V",
+            "分辨率": "12 bit",
+            "供电": "24 V DC，经电源触点",
+            "负载": "> 5 kΩ",
+            "分布式时钟 DC": "支持",
+            "E-bus 电流": "典型 140 mA",
+            "转换时间": "约 100 µs",
+            "页面状态": "regular delivery"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EL4102",
+      "name": "2 通道模拟量电压输出",
+      "category": "I/O 硬件",
+      "subcategory": "EL4xxx · 模拟量输出",
+      "family": "EL4xxx",
+      "kind": "完整订货号",
+      "summary": "2 通道模拟量电压输出，0…10 V。",
+      "specs": {
+        "输出通道数": "2",
+        "输出范围": "0…10 V",
+        "分辨率": "16 bit（含符号）",
+        "供电": "经 E-bus",
+        "负载": "> 5 kΩ",
+        "分布式时钟 DC": "支持",
+        "E-bus 电流": "典型 170 mA",
+        "输出速率": "最高 15 ksps"
+      },
+      "lifecycle": "正常供货（页面查阅时）",
+      "review_state": "已核对官网",
+      "notes": [],
+      "aliases": [
+        "EL4xxx",
+        "EtherCAT",
+        "IO",
+        "模块",
+        "端子",
+        "AO",
+        "模拟量输出",
+        "电压输出"
+      ],
+      "source_ids": [
+        "el4102"
+      ],
+      "checked_on": "2026-11-30",
+      "evidence": [
+        {
+          "source_id": "el4102",
+          "section": "简介 / Product status / Technical data",
+          "observation": "按具体型号页面核对信号、规格和供货状态。",
+          "claims": {
+            "输出通道数": "2",
+            "输出范围": "0…10 V",
+            "分辨率": "16 bit（含符号）",
+            "供电": "经 E-bus",
+            "负载": "> 5 kΩ",
+            "分布式时钟 DC": "支持",
+            "E-bus 电流": "典型 170 mA",
+            "输出速率": "最高 15 ksps",
+            "页面状态": "regular delivery"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EL4021",
+      "name": "1 通道模拟量电流输出",
+      "category": "I/O 硬件",
+      "subcategory": "EL4xxx · 模拟量输出",
+      "family": "EL4xxx",
+      "kind": "完整订货号",
+      "summary": "1 通道模拟量电流输出，4…20 mA。",
+      "specs": {
+        "输出通道数": "1",
+        "输出范围": "4…20 mA",
+        "分辨率": "12 bit",
+        "供电": "24 V DC，经电源触点",
+        "负载": "< 500 Ω",
+        "分布式时钟 DC": "支持",
+        "E-bus 电流": "典型 140 mA",
+        "转换时间": "约 100 µs"
+      },
+      "lifecycle": "正常供货（页面查阅时）",
+      "review_state": "已核对官网",
+      "notes": [],
+      "aliases": [
+        "EL4xxx",
+        "EtherCAT",
+        "IO",
+        "模块",
+        "端子",
+        "AO",
+        "模拟量输出",
+        "电流输出"
+      ],
+      "source_ids": [
+        "el4021"
+      ],
+      "checked_on": "2026-11-30",
+      "evidence": [
+        {
+          "source_id": "el4021",
+          "section": "简介 / Product status / Technical data",
+          "observation": "按具体型号页面核对信号、规格和供货状态。",
+          "claims": {
+            "输出通道数": "1",
+            "输出范围": "4…20 mA",
+            "分辨率": "12 bit",
+            "供电": "24 V DC，经电源触点",
+            "负载": "< 500 Ω",
+            "分布式时钟 DC": "支持",
+            "E-bus 电流": "典型 140 mA",
+            "转换时间": "约 100 µs",
+            "页面状态": "regular delivery"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EL4122",
+      "name": "2 通道模拟量电流输出",
+      "category": "I/O 硬件",
+      "subcategory": "EL4xxx · 模拟量输出",
+      "family": "EL4xxx",
+      "kind": "完整订货号",
+      "summary": "2 通道模拟量电流输出，4…20 mA。",
+      "specs": {
+        "输出通道数": "2",
+        "输出范围": "4…20 mA",
+        "分辨率": "16 bit（含符号）",
+        "供电": "24 V DC，经电源触点",
+        "负载": "< 500 Ω",
+        "分布式时钟 DC": "支持",
+        "E-bus 电流": "典型 110 mA",
+        "输出速率": "产品页列最高 15 ksps，其他模式见来源"
+      },
+      "lifecycle": "正常供货（页面查阅时）",
+      "review_state": "已核对官网",
+      "notes": [],
+      "aliases": [
+        "EL4xxx",
+        "EtherCAT",
+        "IO",
+        "模块",
+        "端子",
+        "AO",
+        "模拟量输出",
+        "电流输出"
+      ],
+      "source_ids": [
+        "el4122",
+        "el4122-infosys"
+      ],
+      "checked_on": "2026-11-30",
+      "evidence": [
+        {
+          "source_id": "el4122",
+          "section": "简介 / Product status / Technical data",
+          "observation": "按具体型号页面核对信号、规格和供货状态。",
+          "claims": {
+            "输出通道数": "2",
+            "输出范围": "4…20 mA",
+            "分辨率": "16 bit（含符号）",
+            "供电": "24 V DC，经电源触点",
+            "负载": "< 500 Ω",
+            "分布式时钟 DC": "支持",
+            "E-bus 电流": "典型 110 mA",
+            "输出速率": "产品页列最高 15 ksps，其他模式见来源",
+            "页面状态": "regular delivery"
+          }
+        },
+        {
+          "source_id": "el4122",
+          "section": "Ordering information",
+          "observation": "该页订货区的型号与页面标题和技术表不同。",
+          "claims": {
+            "订货区列项": "EL4112、ES4112（0…20 mA）"
+          }
+        },
+        {
+          "source_id": "el4122-infosys",
+          "section": "Technische Daten",
+          "observation": "速率取决于 DC 和运行模式，DC 自 EL4122-0000-1017 起支持。",
+          "claims": {
+            "输出范围": "4…20 mA",
+            "DC 关闭": "常规 10 ksps，快速 15 ksps，单通道快速 20 ksps",
+            "DC 启用": "常规 5 ksps，快速模式不可用"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EL4112-0010",
+      "name": "2 通道模拟量电流输出",
+      "category": "I/O 硬件",
+      "subcategory": "EL4xxx · 模拟量输出",
+      "family": "EL4xxx",
+      "kind": "完整订货号",
+      "summary": "2 通道模拟量电流输出，−10…+10 mA。",
+      "specs": {
+        "输出通道数": "2",
+        "输出范围": "−10…+10 mA",
+        "分辨率": "16 bit（含符号）",
+        "供电": "24 V DC，经电源触点",
+        "负载": "< 500 Ω",
+        "分布式时钟 DC": "支持",
+        "E-bus 电流": "典型 110 mA",
+        "输出速率": "最高 15 ksps"
+      },
+      "lifecycle": "正常供货（页面查阅时）",
+      "review_state": "已核对官网",
+      "notes": [],
+      "aliases": [
+        "EL4xxx",
+        "EtherCAT",
+        "IO",
+        "模块",
+        "端子",
+        "AO",
+        "模拟量输出",
+        "电流输出"
+      ],
+      "source_ids": [
+        "el4112-0010"
+      ],
+      "checked_on": "2026-11-30",
+      "evidence": [
+        {
+          "source_id": "el4112-0010",
+          "section": "简介 / Product status / Technical data",
+          "observation": "按具体型号页面核对信号、规格和供货状态。",
+          "claims": {
+            "输出通道数": "2",
+            "输出范围": "−10…+10 mA",
+            "分辨率": "16 bit（含符号）",
+            "供电": "24 V DC，经电源触点",
+            "负载": "< 500 Ω",
+            "分布式时钟 DC": "支持",
+            "E-bus 电流": "典型 110 mA",
+            "输出速率": "最高 15 ksps",
+            "页面状态": "regular delivery"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EL4712",
+      "name": "2 通道模拟量电流输出（过采样）",
+      "category": "I/O 硬件",
+      "subcategory": "EL4xxx · 模拟量输出",
+      "family": "EL4xxx",
+      "kind": "完整订货号",
+      "summary": "2 通道模拟量电流输出（过采样），0…20 mA。",
+      "specs": {
+        "输出通道数": "2",
+        "输出范围": "0…20 mA",
+        "分辨率": "16 bit（含符号）",
+        "供电": "24 V DC，经电源触点",
+        "负载": "< 500 Ω",
+        "分布式时钟 DC": "支持",
+        "E-bus 电流": "典型 100 mA",
+        "转换时间": "约 10 µs",
+        "输出速率": "每通道最高 100 ksps",
+        "过采样倍率": "1…100 可选"
+      },
+      "lifecycle": "正常供货（页面查阅时）",
+      "review_state": "已核对官网",
+      "notes": [],
+      "aliases": [
+        "EL4xxx",
+        "EtherCAT",
+        "IO",
+        "模块",
+        "端子",
+        "AO",
+        "模拟量输出",
+        "电流输出",
+        "oversampling",
+        "过采样"
+      ],
+      "source_ids": [
+        "el4712"
+      ],
+      "checked_on": "2026-11-30",
+      "evidence": [
+        {
+          "source_id": "el4712",
+          "section": "简介 / Product status / Technical data",
+          "observation": "按具体型号页面核对信号、规格和供货状态。",
+          "claims": {
+            "输出通道数": "2",
+            "输出范围": "0…20 mA",
+            "分辨率": "16 bit（含符号）",
+            "供电": "24 V DC，经电源触点",
+            "负载": "< 500 Ω",
+            "分布式时钟 DC": "支持",
+            "E-bus 电流": "典型 100 mA",
+            "转换时间": "约 10 µs",
+            "输出速率": "每通道最高 100 ksps",
+            "过采样倍率": "1…100 可选",
+            "页面状态": "regular delivery"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EL4732",
+      "name": "2 通道模拟量电压输出（过采样）",
+      "category": "I/O 硬件",
+      "subcategory": "EL4xxx · 模拟量输出",
+      "family": "EL4xxx",
+      "kind": "完整订货号",
+      "summary": "2 通道模拟量电压输出（过采样），−10…+10 V。",
+      "specs": {
+        "输出通道数": "2",
+        "输出范围": "−10…+10 V",
+        "分辨率": "16 bit（含符号）",
+        "供电": "经 E-bus",
+        "负载": "> 5 kΩ",
+        "分布式时钟 DC": "支持",
+        "E-bus 电流": "典型 180 mA",
+        "转换时间": "约 10 µs",
+        "输出速率": "最高 100 ksps",
+        "过采样倍率": "1…100 可选"
+      },
+      "lifecycle": "正常供货（页面查阅时）",
+      "review_state": "已核对官网",
+      "notes": [],
+      "aliases": [
+        "EL4xxx",
+        "EtherCAT",
+        "IO",
+        "模块",
+        "端子",
+        "AO",
+        "模拟量输出",
+        "电压输出",
+        "oversampling",
+        "过采样"
+      ],
+      "source_ids": [
+        "el4732"
+      ],
+      "checked_on": "2026-11-30",
+      "evidence": [
+        {
+          "source_id": "el4732",
+          "section": "简介 / Product status / Technical data",
+          "observation": "按具体型号页面核对信号、规格和供货状态。",
+          "claims": {
+            "输出通道数": "2",
+            "输出范围": "−10…+10 V",
+            "分辨率": "16 bit（含符号）",
+            "供电": "经 E-bus",
+            "负载": "> 5 kΩ",
+            "分布式时钟 DC": "支持",
+            "E-bus 电流": "典型 180 mA",
+            "转换时间": "约 10 µs",
+            "输出速率": "最高 100 ksps",
+            "过采样倍率": "1…100 可选",
+            "页面状态": "regular delivery"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EL4374",
+      "name": "2 路模拟量输入 + 2 路模拟量输出",
+      "category": "I/O 硬件",
+      "subcategory": "EL4xxx · 模拟量输出",
+      "family": "EL4xxx",
+      "kind": "完整订货号",
+      "summary": "2 路模拟量输入 + 2 路模拟量输出，−10 V 或 0 V…+10 V / −20 mA、0 mA 或 +4 mA…+20 mA。",
+      "specs": {
+        "输出通道数": "2",
+        "输出范围": "−10 V 或 0 V…+10 V / −20 mA、0 mA 或 +4 mA…+20 mA",
+        "分辨率": "16 bit（含符号）",
+        "供电": "24 V DC（−15%/+20%），经电源触点",
+        "负载": "电压 > 2 kΩ / 电流 < 750 Ω",
+        "分布式时钟 DC": "技术表列为「–」",
+        "E-bus 电流": "典型 90 mA",
+        "输出速率": "每通道最高 2 ksps",
+        "输入通道数": "2（通道可通过 CoE 分别配置电压或电流）"
+      },
+      "lifecycle": "正常供货（页面查阅时）",
+      "review_state": "已核对官网",
+      "notes": [],
+      "aliases": [
+        "EL4xxx",
+        "EtherCAT",
+        "IO",
+        "模块",
+        "端子",
+        "AO",
+        "模拟量输出",
+        "电压/电流输出",
+        "AI",
+        "模拟量输入",
+        "多功能"
+      ],
+      "source_ids": [
+        "el4374",
+        "el4-overview",
+        "el4374-infosys"
+      ],
+      "checked_on": "2026-11-30",
+      "evidence": [
+        {
+          "source_id": "el4374",
+          "section": "简介 / Product status / Technical data",
+          "observation": "按具体型号页面核对信号、规格和供货状态。",
+          "claims": {
+            "输出通道数": "2",
+            "输出范围": "−10 V 或 0 V…+10 V / −20 mA、0 mA 或 +4 mA…+20 mA",
+            "分辨率": "16 bit（含符号）",
+            "供电": "24 V DC（−15%/+20%），经电源触点",
+            "负载": "电压 > 2 kΩ / 电流 < 750 Ω",
+            "分布式时钟 DC": "技术表列为「–」",
+            "E-bus 电流": "典型 90 mA",
+            "输出速率": "每通道最高 2 ksps",
+            "输入通道数": "2（通道可通过 CoE 分别配置电压或电流）",
+            "页面状态": "regular delivery"
+          }
+        },
+        {
+          "source_id": "el4-overview",
+          "section": "EL4xxx | Analog output",
+          "observation": "总览未区分输入和输出速率。",
+          "claims": {
+            "速率": "1 ksps"
+          }
+        },
+        {
+          "source_id": "el4374-infosys",
+          "section": "Analog input / Analog output",
+          "observation": "InfoSys 与具体产品页的输入、输出额定速率一致。",
+          "claims": {
+            "输入采样率": "每通道最高 2 ksps",
+            "输出速率": "每通道最高 2 ksps"
+          }
+        }
+      ]
     }
   ],
   "relations": [
@@ -46931,6 +47569,59 @@
       "source_ids": [
         "ek1100"
       ]
+    },
+    {
+      "id": "D004",
+      "type": "资料差异",
+      "product_ids": [
+        "EL4374"
+      ],
+      "title": "EL4374 总览与具体型号资料的速率不同",
+      "description": "官网选型总览列 1 ksps，具体产品页和 InfoSys 分别列出每通道最高 2 ksps。",
+      "observations": [
+        {
+          "source_id": "el4-overview",
+          "statement": "表格总览列 1 ksps。"
+        },
+        {
+          "source_id": "el4374",
+          "statement": "技术表的输入和输出均列每通道最高 2 ksps。"
+        },
+        {
+          "source_id": "el4374-infosys",
+          "statement": "技术数据同样列每通道最高 2 ksps。"
+        }
+      ],
+      "resolution": "选型摘要采用具体型号技术表，保留总览差异。1 ksps 是否适用于旧修订待核实。",
+      "source_ids": [
+        "el4-overview",
+        "el4374",
+        "el4374-infosys"
+      ]
+    },
+    {
+      "id": "D005",
+      "type": "资料差异",
+      "product_ids": [
+        "EL4122"
+      ],
+      "title": "EL4122 产品页的订货区列出其他型号",
+      "description": "页面标题及技术表为 EL4122（4…20 mA），但订货区列 EL4112 和 ES4112（0…20 mA）。",
+      "observations": [
+        {
+          "source_id": "el4122",
+          "statement": "标题和技术表为 EL4122；订货区列 EL4112、ES4112。"
+        },
+        {
+          "source_id": "el4122-infosys",
+          "statement": "EL4122 技术数据明确列 4…20 mA，并按 DC 和运行模式区分速率。"
+        }
+      ],
+      "resolution": "保留产品型号和 4…20 mA 技术规格，订货区列项待向倍福核实。",
+      "source_ids": [
+        "el4122",
+        "el4122-infosys"
+      ]
     }
   ],
   "backlog": [
@@ -46973,7 +47664,11 @@
     {
       "topic": "EL3xxx 后续扩展与修订",
       "reason": "本批以官网 EL/ED3xxx 表格总览中的 117 个 EL3xxx 具体产品页为范围，不包含 ED、ES、ELM、EM、ELX，也不声称覆盖历史停产型号、未在当前总览列出的特殊后缀或所有硬件修订。"
+    },
+    {
+      "topic": "EL4xxx 后续扩展",
+      "reason": "已核对 9 个具体型号，EL4xxx 的其余型号和后缀、ED/ES/ELX 产品仍待查。EL4374 的历史修订及 EL4122 产品页的订货区差异待核实。"
     }
   ],
-  "updated_at": "2026-11-23T10:33:57+08:00"
+  "updated_at": "2026-11-30T10:45:44+08:00"
 }
