@@ -4,6 +4,8 @@
 
 ## 下载
 
+![Beckhoff Finder v1.02 实测界面：跨网段同时发现 Linux TC3、WES7 TC2 与 WinCE 7 控制器](docs/v1.02-preview.png)
+
 当前公开版本：**v1.02**。各版本（含旧版 V1.01 回溯）见下方版本记录。
 
 - **v1.02（推荐）**：[Beckhoff Finder v1.02 Release](https://github.com/vollmer2012/beckhoff-toolbox/releases/tag/beckhoff-finder-v1.02) · 直接下载 [`beckhoff.finder.v1.02.exe`](https://github.com/vollmer2012/beckhoff-toolbox/releases/download/beckhoff-finder-v1.02/beckhoff.finder.v1.02.exe)
