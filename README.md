@@ -31,6 +31,7 @@ EL4xxx 已部分收录，其余型号待核对。尚未覆盖运动控制、伺�
 | --- | --- | --- |
 | [TwinCAT2 CE CerDisp](projects/TwinCAT2-CE-CerDisp/README.md) | TwinCAT 2 程序导出：读取网卡信息并尝试启动 CE 端 CerDisp | 用户反馈已在 CX8090、CX5120-0111 上测试；用于通过plc程序开启ce系统控制器的远程桌面进程 |
 | [Beckhoff Finder](projects/Beckhoff-Finder/README.md) | Windows 10/11 64位免驱单文件工具，EXE 通过 Releases 分发（不公开源码） | [v1.02 运行版已发布](https://github.com/vollmer2012/beckhoff-toolbox/releases/tag/beckhoff-finder-v1.02)（约 3.29 MiB，保留 V1.01 下载）；用于同/跨网段快速发现 Beckhoff 控制器 |
+| [TwinCAT本地路由清理工具](projects/TwinCAT-Local-Route-Cleaner/README.md) | Windows 7/10/11（32/64位）零运行库单文件工具，EXE 通过 Releases 分发（不公开源码） | [v1.01 运行版已发布](https://github.com/vollmer2012/beckhoff-toolbox/releases/tag/twincat-local-route-cleaner-v1.01)（约 103.5 KB）；用于一键清空当前本机（编程端）TC2/TC3 全部历史路由并自动恢复托盘模式 |
 | [TC3 授权响应文件查看工具](projects/TC3-License-Response-Viewer/README.md) | Windows EXE 运行版，产品元数据名称 TwinCAT_License_UI_Viewer | V1.0 运行版已发布；用于快速查看tc3授权响应文件的概括 |
 
 | [Boot Scanner · Boot 查看器](projects/TwinCAT-Boot-Scanner/README.md) | C# / .NET 8 / WinForms；离线只读查看部分 TwinCAT Boot 配置与符号 | [v1.1.2-preview.1 公开预览](https://github.com/vollmer2012/beckhoff-toolbox/releases/tag/twincat-boot-scanner-v1.1.2-preview.1) · [单 EXE 下载](https://github.com/vollmer2012/beckhoff-toolbox/releases/download/twincat-boot-scanner-v1.1.2-preview.1/BootScanner.exe)；本项目目录采用 MIT，WSM 完整工程尚未解码 |
@@ -53,6 +54,9 @@ projects/
       README.md
       开启CEROMET查看IP.EXP
   Beckhoff-Finder/
+    README.md
+    SHA256SUMS.txt
+  TwinCAT-Local-Route-Cleaner/
     README.md
     SHA256SUMS.txt
   TC3-License-Response-Viewer/
